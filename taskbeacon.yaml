@@ -1,0 +1,22 @@
+id: T000092
+slug: cognitive-reflection-test
+title: Cognitive Reflection Test
+variant: baseline
+license: MIT
+maturity: smoke_tested
+version:
+  release_tag: v0.1.0
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: psyflow
+  entrypoint: main.py
+acquisition: behavior
+language: Chinese
+canonical: true
+evidence:
+  - https://doi.org/10.1257/089533005775196732
+  - https://doi.org/10.3758/s13428-017-0963-x
+  - https://doi.org/10.7554/eLife.56345
+maintainer:
+  - TaskBeacon

@@ -1,0 +1,1345 @@
+[
+  {
+    "id": "W2981731882",
+    "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
+    "authors": [
+      "Alejandro Barredo Arrieta",
+      "Natalia D\u00edaz-Rodr\u00edguez",
+      "Javier Del Ser",
+      "Adrien Bennetot",
+      "Siham Tabik",
+      "Alberto Barbado",
+      "Salvador Garc\u00eda",
+      "Sergio Gil-L\u00f3pez",
+      "Daniel Molina",
+      "Richard Benjamins",
+      "Raja Chatila",
+      "Francisco Herrera"
+    ],
+    "year": 2019,
+    "journal": "Information Fusion",
+    "doi_or_url": "https://doi.org/10.1016/j.inffus.2019.12.012",
+    "citation_count": 9598,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2284386481",
+    "title": "How to plan and perform a qualitative study using content analysis",
+    "authors": [
+      "Mariette Bengtsson"
+    ],
+    "year": 2016,
+    "journal": "NursingPlus Open",
+    "doi_or_url": "https://doi.org/10.1016/j.npls.2016.01.001",
+    "citation_count": 4671,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1998800754",
+    "title": "Clusters and knowledge: local buzz, global pipelines and the process of knowledge creation",
+    "authors": [
+      "Harald Bathelt",
+      "Anders Malmberg",
+      "Peter Maskell"
+    ],
+    "year": 2004,
+    "journal": "Progress in Human Geography",
+    "doi_or_url": "https://doi.org/10.1191/0309132504ph469oa",
+    "citation_count": 4406,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2969625533",
+    "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+    "authors": [
+      "Yogesh K. Dwivedi",
+      "Laurie Hughes",
+      "Elvira Ismagilova",
+      "Gert Aarts",
+      "Crispin Coombs",
+      "Tom Crick",
+      "Yanqing Duan",
+      "Rohita Dwivedi",
+      "John S. Edwards",
+      "Aled Eirug",
+      "Vassilis Galanos",
+      "P. Vigneswara Ilavarasan"
+    ],
+    "year": 2019,
+    "journal": "International Journal of Information Management",
+    "doi_or_url": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+    "citation_count": 4247,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4360620450",
+    "title": "Opinion Paper: \u201cSo what if ChatGPT wrote it?\u201d Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+    "authors": [
+      "Yogesh K. Dwivedi",
+      "Nir Kshetri",
+      "Laurie Hughes",
+      "Emma Slade",
+      "Anand Jeyaraj",
+      "Arpan Kumar Kar",
+      "Abdullah M. Baabdullah",
+      "Alex Koohang",
+      "Vishnupriya Raghavan",
+      "Manju Ahuja",
+      "Hanaa Albanna",
+      "Mousa Ahmad Albashrawi"
+    ],
+    "year": 2023,
+    "journal": "International Journal of Information Management",
+    "doi_or_url": "https://doi.org/10.1016/j.ijinfomgt.2023.102642",
+    "citation_count": 4049,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2096016260",
+    "title": "Heuristic Decision Making",
+    "authors": [
+      "Gerd Gigerenzer",
+      "Wolfgang Gaissmaier"
+    ],
+    "year": 2010,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-120709-145346",
+    "citation_count": 3993,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1971772643",
+    "title": "A critique of the cross-lagged panel model.",
+    "authors": [
+      "Ellen L. Hamaker",
+      "Rebecca M. Kuiper",
+      "Raoul P. P. P. Grasman"
+    ],
+    "year": 2015,
+    "journal": "Psychological Methods",
+    "doi_or_url": "https://doi.org/10.1037/a0038889",
+    "citation_count": 3863,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2112957339",
+    "title": "Confronting the Challenges of Participatory Culture: Media Education for the 21st Century",
+    "authors": [
+      "Henry Jenkins",
+      "Ravi Purushotma"
+    ],
+    "year": 2006,
+    "journal": "Project Muse (Johns Hopkins University)",
+    "doi_or_url": "https://openalex.org/W2112957339",
+    "citation_count": 3197,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2098880898",
+    "title": "A Conceptual Framework for Assessing Motivation and Self-Regulated Learning in College Students",
+    "authors": [
+      "Paul R. Pintrich"
+    ],
+    "year": 2004,
+    "journal": "Educational Psychology Review",
+    "doi_or_url": "https://doi.org/10.1007/s10648-004-0006-x",
+    "citation_count": 3170,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1995453178",
+    "title": "The narrative constitution of identity: A relational and network approach",
+    "authors": [
+      "Margaret R. Somers"
+    ],
+    "year": 1994,
+    "journal": "Theory and Society",
+    "doi_or_url": "https://doi.org/10.1007/bf00992905",
+    "citation_count": 2924,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2159012497",
+    "title": "Work Group Diversity and Group Performance: An Integrative Model and Research Agenda.",
+    "authors": [
+      "Daan van Knippenberg",
+      "Carsten K. W. De Dreu",
+      "Astrid C. Homan"
+    ],
+    "year": 2004,
+    "journal": "Journal of Applied Psychology",
+    "doi_or_url": "https://doi.org/10.1037/0021-9010.89.6.1008",
+    "citation_count": 2878,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2610102381",
+    "title": "Digital Innovation Management: Reinventing Innovation Management Research in a Digital World",
+    "authors": [
+      "Satish Nambisan",
+      "Kalle Lyytinen",
+      "Ann Majchrzak",
+      "Michael Song"
+    ],
+    "year": 2017,
+    "journal": "MIS Quarterly",
+    "doi_or_url": "https://doi.org/10.25300/misq/2017/41:1.03",
+    "citation_count": 2838,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2157853130",
+    "title": "The Brain's concepts: the role of the Sensory-motor system in conceptual knowledge",
+    "authors": [
+      "Vittorio Gallese",
+      "George Lakoff"
+    ],
+    "year": 2005,
+    "journal": "Cognitive Neuropsychology",
+    "doi_or_url": "https://doi.org/10.1080/02643290442000310",
+    "citation_count": 2729,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2597900308",
+    "title": "A Review of Self-regulated Learning: Six Models and Four Directions for Research",
+    "authors": [
+      "Ernesto Panadero"
+    ],
+    "year": 2017,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2017.00422",
+    "citation_count": 2671,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3035686316",
+    "title": "Setting the future of digital and social media marketing research: Perspectives and research propositions",
+    "authors": [
+      "Yogesh K. Dwivedi",
+      "Elvira Ismagilova",
+      "David L. Hughes",
+      "Jamie Carlson",
+      "Raffaele Filieri",
+      "Jenna Jacobson",
+      "Varsha Jain",
+      "Heikki Karjaluoto",
+      "Hajer K\u00e9fi",
+      "Anjala S. Krishen",
+      "Vikram Kumar",
+      "Mohammad M. Rahman"
+    ],
+    "year": 2020,
+    "journal": "International Journal of Information Management",
+    "doi_or_url": "https://doi.org/10.1016/j.ijinfomgt.2020.102168",
+    "citation_count": 2545,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2168447582",
+    "title": "Teacher cognition in language teaching: A review of research on what language teachers think, know, believe, and do",
+    "authors": [
+      "Simon Borg"
+    ],
+    "year": 2003,
+    "journal": "Language Teaching",
+    "doi_or_url": "https://doi.org/10.1017/s0261444803001903",
+    "citation_count": 2511,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2164513234",
+    "title": "Beyond Money",
+    "authors": [
+      "Ed Diener",
+      "Martin E. P. Seligman"
+    ],
+    "year": 2004,
+    "journal": "Gothic.net",
+    "doi_or_url": "https://doi.org/10.1111/j.0963-7214.2004.00501001.x",
+    "citation_count": 2500,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2144421443",
+    "title": "The Common Neural Basis of Autobiographical Memory, Prospection, Navigation, Theory of Mind, and the Default Mode: A Quantitative Meta-analysis",
+    "authors": [
+      "R. Nathan Spreng",
+      "Raymond A. Mar",
+      "Alice S. N. Kim"
+    ],
+    "year": 2008,
+    "journal": "Journal of Cognitive Neuroscience",
+    "doi_or_url": "https://doi.org/10.1162/jocn.2008.21029",
+    "citation_count": 2214,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2167796542",
+    "title": "Using Bayes to get the most out of non-significant results",
+    "authors": [
+      "Zolt\u00e1n Dienes"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2014.00781",
+    "citation_count": 2126,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4251446432",
+    "title": "Field Experiments",
+    "authors": [
+      "Glenn W. Harrison",
+      "John A. List"
+    ],
+    "year": 2004,
+    "journal": "Journal of Economic Literature",
+    "doi_or_url": "https://doi.org/10.1257/0022051043004577",
+    "citation_count": 2099,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2122387224",
+    "title": "The New Political Role of Business in a Globalized World: A Review of a New Perspective on CSR and its Implications for the Firm, Governance, and Democracy",
+    "authors": [
+      "Andreas Georg Scherer",
+      "Guido Palazzo"
+    ],
+    "year": 2010,
+    "journal": "Journal of Management Studies",
+    "doi_or_url": "https://doi.org/10.1111/j.1467-6486.2010.00950.x",
+    "citation_count": 2087,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3121274724",
+    "title": "Lazy, not biased: Susceptibility to partisan fake news is better explained by lack of reasoning than by motivated reasoning",
+    "authors": [
+      "Gordon Pennycook",
+      "David G. Rand"
+    ],
+    "year": 2018,
+    "journal": "Cognition",
+    "doi_or_url": "https://doi.org/10.1016/j.cognition.2018.06.011",
+    "citation_count": 2036,
+    "is_high_impact": false,
+    "open_access": false,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2487200295",
+    "title": "Critical analysis of Big Data challenges and analytical methods",
+    "authors": [
+      "Uthayasankar Sivarajah",
+      "Muhammad Mustafa Kamal",
+      "Zahir Irani",
+      "Vishanth Weerakkody"
+    ],
+    "year": 2016,
+    "journal": "Journal of Business Research",
+    "doi_or_url": "https://doi.org/10.1016/j.jbusres.2016.08.001",
+    "citation_count": 2036,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2953836153",
+    "title": "The Interaction of Person-Affect-Cognition-Execution (I-PACE) model for addictive behaviors: Update, generalization to addictive behaviors beyond internet-use disorders, and specification of the process character of addictive behaviors",
+    "authors": [
+      "Matthias Brand",
+      "Elisa Wegmann",
+      "Rudolf Stark",
+      "Astrid M\u00fcller",
+      "Klaus W\u00f6lfling",
+      "Trevor W. Robbins",
+      "Marc N. Potenza"
+    ],
+    "year": 2019,
+    "journal": "Neuroscience & Biobehavioral Reviews",
+    "doi_or_url": "https://doi.org/10.1016/j.neubiorev.2019.06.032",
+    "citation_count": 1940,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2125976408",
+    "title": "\u201cEconomic man\u201d in cross-cultural perspective: Behavioral experiments in 15 small-scale societies",
+    "authors": [
+      "Joseph Henrich",
+      "Robert Boyd",
+      "Samuel Bowles",
+      "Colin F. Camerer",
+      "Ernst Fehr",
+      "Herbert Gintis",
+      "Richard McElreath",
+      "Michael Alvard",
+      "Abigail Barr",
+      "Jean Ensminger",
+      "Natalie Henrich",
+      "Kim Hill"
+    ],
+    "year": 2005,
+    "journal": "Behavioral and Brain Sciences",
+    "doi_or_url": "https://doi.org/10.1017/s0140525x05000142",
+    "citation_count": 1938,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2131055507",
+    "title": "The Capital Asset Pricing Model: Theory and Evidence",
+    "authors": [
+      "Eugene F. Fama",
+      "Kenneth R. French"
+    ],
+    "year": 2004,
+    "journal": "The Journal of Economic Perspectives",
+    "doi_or_url": "https://doi.org/10.1257/0895330042162430",
+    "citation_count": 1937,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4386142022",
+    "title": "Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+    "authors": [
+      "Vikas Hassija",
+      "Vinay Chamola",
+      "Atmesh Mahapatra",
+      "Abhinandan Singal",
+      "Divyansh Goel",
+      "Kaizhu Huang",
+      "Simone Scardapane",
+      "Indro Spinelli",
+      "Mufti Mahmud",
+      "Amir Hussain"
+    ],
+    "year": 2023,
+    "journal": "Cognitive Computation",
+    "doi_or_url": "https://doi.org/10.1007/s12559-023-10179-8",
+    "citation_count": 1930,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2012462205",
+    "title": "Heart Rate Variability, Prefrontal Neural Function, and Cognitive Performance: The Neurovisceral Integration Perspective on Self-regulation, Adaptation, and Health",
+    "authors": [
+      "Julian F. Thayer",
+      "Anita L. Hansen",
+      "Evelyn Saus-Rose",
+      "Bj\u00f8rn Helge Johnsen"
+    ],
+    "year": 2009,
+    "journal": "Annals of Behavioral Medicine",
+    "doi_or_url": "https://doi.org/10.1007/s12160-009-9101-z",
+    "citation_count": 1870,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2118796430",
+    "title": "Social cognition and the brain: A meta\u2010analysis",
+    "authors": [
+      "Frank Van Overwalle"
+    ],
+    "year": 2008,
+    "journal": "Human Brain Mapping",
+    "doi_or_url": "https://doi.org/10.1002/hbm.20547",
+    "citation_count": 1837,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3001065916",
+    "title": "Basic psychological need theory: Advancements, critical themes, and future directions",
+    "authors": [
+      "Maarten Vansteenkiste",
+      "Richard M. Ryan",
+      "Bart Soenens"
+    ],
+    "year": 2020,
+    "journal": "Motivation and Emotion",
+    "doi_or_url": "https://doi.org/10.1007/s11031-019-09818-1",
+    "citation_count": 1790,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2475426101",
+    "title": "A conceptual framework for integrated STEM education",
+    "authors": [
+      "Todd R. Kelley",
+      "J. Geoff Knowles"
+    ],
+    "year": 2016,
+    "journal": "International Journal of STEM Education",
+    "doi_or_url": "https://doi.org/10.1186/s40594-016-0046-z",
+    "citation_count": 1768,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3215201135",
+    "title": "Conceptualizing AI literacy: An exploratory review",
+    "authors": [
+      "Davy Tsz Kit Ng",
+      "Jac Ka Lok Leung",
+      "Samuel Kai Wah Chu",
+      "Shen Qiao"
+    ],
+    "year": 2021,
+    "journal": "Computers and Education Artificial Intelligence",
+    "doi_or_url": "https://doi.org/10.1016/j.caeai.2021.100041",
+    "citation_count": 1727,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2121454967",
+    "title": "Attachment and reflective function: Their role in self-organization",
+    "authors": [
+      "Peter Fonagy",
+      "Mary Target"
+    ],
+    "year": 1997,
+    "journal": "Development and Psychopathology",
+    "doi_or_url": "https://doi.org/10.1017/s0954579497001399",
+    "citation_count": 1684,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2134248637",
+    "title": "The Angular Gyrus",
+    "authors": [
+      "Mohamed L. Seghier"
+    ],
+    "year": 2012,
+    "journal": "The Neuroscientist",
+    "doi_or_url": "https://doi.org/10.1177/1073858412440596",
+    "citation_count": 1648,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2065182128",
+    "title": "Research on Cooperative Learning and Achievement: What We Know, What We Need to Know",
+    "authors": [
+      "Robert E. Slavin"
+    ],
+    "year": 1996,
+    "journal": "Contemporary Educational Psychology",
+    "doi_or_url": "https://doi.org/10.1006/ceps.1996.0004",
+    "citation_count": 1639,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2325035506",
+    "title": "Empathy: A Review of the Concept",
+    "authors": [
+      "Benjamin M. P. Cuff",
+      "Sarah Brown",
+      "Laura Taylor",
+      "Douglas Howat"
+    ],
+    "year": 2014,
+    "journal": "Emotion Review",
+    "doi_or_url": "https://doi.org/10.1177/1754073914558466",
+    "citation_count": 1612,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2117104588",
+    "title": "Prevalence and correlates of adult attention-deficit hyperactivity disorder: meta-analysis",
+    "authors": [
+      "Vikt\u00f3ria Simon",
+      "P\u00e1l Czobor",
+      "S\u00e1ra B\u00e1lint",
+      "\u00c1gnes M\u00e9sz\u00e1ros",
+      "Istv\u00e1n Bitter"
+    ],
+    "year": 2009,
+    "journal": "The British Journal of Psychiatry",
+    "doi_or_url": "https://doi.org/10.1192/bjp.bp.107.048827",
+    "citation_count": 1599,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2618208446",
+    "title": "Statistical physics of human cooperation",
+    "authors": [
+      "Matja\u017e Perc",
+      "Jillian Jordan",
+      "David G. Rand",
+      "Zhen Wang",
+      "Stefano Boccaletti",
+      "Attila Szolnoki"
+    ],
+    "year": 2017,
+    "journal": "Physics Reports",
+    "doi_or_url": "https://doi.org/10.1016/j.physrep.2017.05.004",
+    "citation_count": 1595,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4366783381",
+    "title": "Artificial intelligence in higher education: the state of the field",
+    "authors": [
+      "Helen Crompton",
+      "Diane Burke"
+    ],
+    "year": 2023,
+    "journal": "International Journal of Educational Technology in Higher Education",
+    "doi_or_url": "https://doi.org/10.1186/s41239-023-00392-8",
+    "citation_count": 1580,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2905498624",
+    "title": "Understanding Conspiracy Theories",
+    "authors": [
+      "Karen M. Douglas",
+      "Joseph E. Uscinski",
+      "Robbie M. Sutton",
+      "Aleksandra Cichocka",
+      "T\u00fcrkay Salim Nefes",
+      "Chee Siang Ang",
+      "Farzin Deravi"
+    ],
+    "year": 2019,
+    "journal": "Political Psychology",
+    "doi_or_url": "https://doi.org/10.1111/pops.12568",
+    "citation_count": 1538,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2761197918",
+    "title": "Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation",
+    "authors": [
+      "Nicholas T. Van Dam",
+      "Marieke K. van Vugt",
+      "David R. Vago",
+      "Laura Schmalzl",
+      "Clifford D. Saron",
+      "Andrew Olendzki",
+      "Ted Meissner",
+      "Sara W. Lazar",
+      "Catherine E. Kerr",
+      "Jolie Gorchov",
+      "Kieran C. R. Fox",
+      "Brent A. Field"
+    ],
+    "year": 2017,
+    "journal": "Perspectives on Psychological Science",
+    "doi_or_url": "https://doi.org/10.1177/1745691617709589",
+    "citation_count": 1528,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4362515116",
+    "title": "A Survey of Large Language Models",
+    "authors": [
+      "Wayne Xin Zhao",
+      "Kun Zhou",
+      "Junyi Li",
+      "Tianyi Tang",
+      "Zican Dong",
+      "Yupeng Hou",
+      "Beichen Zhang",
+      "Yingqian Min",
+      "Junjie Zhang",
+      "Peiyu Liu",
+      "Xiaolei Wang",
+      "Yifan Du"
+    ],
+    "year": 2026,
+    "journal": "Frontiers of Computer Science",
+    "doi_or_url": "https://doi.org/10.1007/s11704-026-60308-3",
+    "citation_count": 1495,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3124957586",
+    "title": "Artificial intelligence capability: Conceptualization, measurement calibration, and empirical study on its impact on organizational creativity and firm performance",
+    "authors": [
+      "Patrick Mikalef",
+      "Manjul Gupta"
+    ],
+    "year": 2021,
+    "journal": "Information & Management",
+    "doi_or_url": "https://doi.org/10.1016/j.im.2021.103434",
+    "citation_count": 1463,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2801023641",
+    "title": "QUALITATIVE RESEARCH METHODOLOGY IN SOCIAL SCIENCES AND RELATED SUBJECTS",
+    "authors": [
+      "Haradhan Kumar Mohajan"
+    ],
+    "year": 2018,
+    "journal": "Journal of Economic Development Environment and People",
+    "doi_or_url": "https://doi.org/10.26458/jedep.v7i1.571",
+    "citation_count": 1457,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2129134806",
+    "title": "The Experience of Emotion",
+    "authors": [
+      "Lisa Feldman Barrett",
+      "Batja Mesquita",
+      "Kevin N. Ochsner",
+      "James J. Gross"
+    ],
+    "year": 2006,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev.psych.58.110405.085709",
+    "citation_count": 1384,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2009595209",
+    "title": "Why Do Ethnic Groups Rebel? New Data and Analysis",
+    "authors": [
+      "Lars\u2010Erik Cederman",
+      "Andreas Wimmer",
+      "Brian Min"
+    ],
+    "year": 2009,
+    "journal": "World Politics",
+    "doi_or_url": "https://doi.org/10.1017/s0043887109990219",
+    "citation_count": 1360,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2169571673",
+    "title": "The Anatomy of a Design Theory",
+    "authors": [
+      "David Jones",
+      "Shirley Gregor"
+    ],
+    "year": 2007,
+    "journal": "Journal of the Association for Information Systems",
+    "doi_or_url": "https://doi.org/10.17705/1jais.00129",
+    "citation_count": 1357,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4206236567",
+    "title": "The psychological drivers of misinformation belief and its resistance to correction",
+    "authors": [
+      "Ullrich K. H. Ecker",
+      "Stephan Lewandowsky",
+      "John Cook",
+      "Philipp Schmid",
+      "Lisa K. Fazio",
+      "Nadia M. Brashier",
+      "Panayiota Kendeou",
+      "Emily K. Vraga",
+      "Michelle A. Amazeen"
+    ],
+    "year": 2022,
+    "journal": "Nature Reviews Psychology",
+    "doi_or_url": "https://doi.org/10.1038/s44159-021-00006-y",
+    "citation_count": 1336,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2904860816",
+    "title": "Beyond confidence: Development of a measure assessing the 5C psychological antecedents of vaccination",
+    "authors": [
+      "Cornelia Betsch",
+      "Philipp Schmid",
+      "Dorothee Heinemeier",
+      "Lars Korn",
+      "Cindy Holtmann",
+      "Robert B\u00f6hm"
+    ],
+    "year": 2018,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0208601",
+    "citation_count": 1334,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3195599406",
+    "title": "Network analysis of multivariate data in psychological science",
+    "authors": [
+      "Denny Borsboom",
+      "Marie K. Deserno",
+      "Mijke Rhemtulla",
+      "Sacha Epskamp",
+      "Eiko I. Fried",
+      "Richard J. McNally",
+      "Donald J. Robinaugh",
+      "Marco Perugini",
+      "Jonas Dalege",
+      "Giulio Costantini",
+      "Adela\u2010Maria Isvoranu",
+      "Anna Wysocki"
+    ],
+    "year": 2021,
+    "journal": "Nature Reviews Methods Primers",
+    "doi_or_url": "https://doi.org/10.1038/s43586-021-00055-w",
+    "citation_count": 1330,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4400789899",
+    "title": "On world development indicators",
+    "authors": [
+      "\u042e.\u041f. \u041b\u0443\u043a\u0430\u0448\u0438\u043d",
+      "\u041b.\u0418. \u0420\u0430\u0445\u043b\u0438\u043d\u0430"
+    ],
+    "year": 2021,
+    "journal": "Vestnik MIRBIS.",
+    "doi_or_url": "https://doi.org/10.25634/mirbis.2021.2.1",
+    "citation_count": 1311,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2133986828",
+    "title": "What do we know about audit quality?",
+    "authors": [
+      "Jere R. Francis"
+    ],
+    "year": 2004,
+    "journal": "The British Accounting Review",
+    "doi_or_url": "https://doi.org/10.1016/j.bar.2004.09.003",
+    "citation_count": 1308,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3199189488",
+    "title": "Artificial intelligence in education: Addressing ethical challenges in K-12 settings",
+    "authors": [
+      "Selin Akg\u00fcn",
+      "Christine Greenhow"
+    ],
+    "year": 2021,
+    "journal": "AI and Ethics",
+    "doi_or_url": "https://doi.org/10.1007/s43681-021-00096-7",
+    "citation_count": 1306,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2128340945",
+    "title": "Epistemologically authentic inquiry in schools: A theoretical framework for evaluating inquiry tasks",
+    "authors": [
+      "Clark A. Chinn",
+      "Betina A. Malhotra"
+    ],
+    "year": 2002,
+    "journal": "Science Education",
+    "doi_or_url": "https://doi.org/10.1002/sce.10001",
+    "citation_count": 1298,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W175458479",
+    "title": "Ideology, motivated reasoning, and cognitive reflection",
+    "authors": [
+      "Dan M. Kahan"
+    ],
+    "year": 2013,
+    "journal": "Judgment and Decision Making",
+    "doi_or_url": "https://doi.org/10.1017/s1930297500005271",
+    "citation_count": 1279,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4361204578",
+    "title": "A SWOT analysis of ChatGPT: Implications for educational practice and research",
+    "authors": [
+      "Mohammadreza Farrokhnia",
+      "Seyyed Kazem Banihashem",
+      "Omid Noroozi",
+      "A.E.J. Wals"
+    ],
+    "year": 2023,
+    "journal": "Innovations in Education and Teaching International",
+    "doi_or_url": "https://doi.org/10.1080/14703297.2023.2195846",
+    "citation_count": 1249,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2783489174",
+    "title": "On the Methodological Framework of Composite Indices: A Review of the Issues of Weighting, Aggregation, and Robustness",
+    "authors": [
+      "Salvatore Greco",
+      "Alessio Ishizaka",
+      "Menelaos Tasiou",
+      "Gianpiero Torrisi"
+    ],
+    "year": 2018,
+    "journal": "Social Indicators Research",
+    "doi_or_url": "https://doi.org/10.1007/s11205-017-1832-9",
+    "citation_count": 1220,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2557811647",
+    "title": "Conservation social science: Understanding and integrating human dimensions to improve conservation",
+    "authors": [
+      "Nathan Bennett",
+      "Robin Roth",
+      "Sarah C. Klain",
+      "Kai M. A. Chan",
+      "Patrick Christie",
+      "Douglas A. Clark",
+      "Georgina Cullman",
+      "Deborah Curran",
+      "Trevor J. Durbin",
+      "Graham Epstein",
+      "Alison Greenberg",
+      "Michael Nelson"
+    ],
+    "year": 2016,
+    "journal": "Biological Conservation",
+    "doi_or_url": "https://doi.org/10.1016/j.biocon.2016.10.006",
+    "citation_count": 1214,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2096524996",
+    "title": "School Readiness and Self-Regulation: A Developmental Psychobiological Approach",
+    "authors": [
+      "Clancy Blair",
+      "C. Cybele Raver"
+    ],
+    "year": 2014,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-010814-015221",
+    "citation_count": 1212,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3156614709",
+    "title": "A Review of Artificial Intelligence (AI) in Education from 2010 to 2020",
+    "authors": [
+      "Xuesong Zhai",
+      "Xiaoyan Chu",
+      "Ching Sing Chai",
+      "Morris Siu\u2013Yung Jong",
+      "Andreja Isteni\u010d Star\u010di\u010d",
+      "Michael Spector",
+      "Jia\u2010Bao Liu",
+      "Yuan Jing",
+      "Yan Li"
+    ],
+    "year": 2021,
+    "journal": "Complexity",
+    "doi_or_url": "https://doi.org/10.1155/2021/8812542",
+    "citation_count": 1209,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]

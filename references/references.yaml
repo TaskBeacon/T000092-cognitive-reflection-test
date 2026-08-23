@@ -1,0 +1,74 @@
+task_id: T000092
+generated_at: '2026-08-23T09:32:17Z'
+selection_policy: tiered_mix_high_impact_plus_high_citation_open_access
+citation_threshold: 100
+papers:
+- id: W2161080627
+  title: Cognitive Reflection and Decision Making
+  authors:
+  - Shane Frederick
+  year: 2005
+  journal: Journal of Economic Perspectives
+  doi_or_url: https://doi.org/10.1257/089533005775196732
+  citation_count: 5369
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - canonical_three_item_protocol
+  - item_wording
+  - correct_and_intuitive_answers
+  - score_definition
+  parameter_bindings:
+    task.total_trials: 3
+    task.conditions:
+    - classic_crt
+    task.item_ids:
+    - bat_ball
+    - widgets
+    - lily_pads
+    task.score_range:
+    - 0
+    - 3
+  notes: Canonical source. The AEA page offers complimentary full text and Yale hosts
+    a publicly accessible manuscript; treated as accessible protocol evidence. Citation
+    count checked against OpenAlex on 2026-08-23.
+- id: W2747940070
+  title: The cognitive reflection test is robust to multiple exposures
+  authors:
+  - Michal Bialek
+  - Gordon Pennycook
+  year: 2017
+  journal: Behavior Research Methods
+  doi_or_url: https://doi.org/10.3758/s13428-017-0963-x
+  citation_count: 159
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - construct_validity
+  - repeat_exposure_context
+  - open_ended_response_classification
+  parameter_bindings: {}
+  notes: CC BY open-access article. Citation count checked against OpenAlex on 2026-08-23.
+- id: W3030282696
+  title: Paranoia as a deficit in non-social belief updating
+  authors:
+  - Erin Reed
+  - Stefan Uddenberg
+  - Praveen Suthaharan
+  - Christoph Mathys
+  - Jane R. Taylor
+  - Stephanie M. Groman
+  - Philip R. Corlett
+  year: 2020
+  journal: eLife
+  doi_or_url: https://doi.org/10.7554/eLife.56345
+  citation_count: 151
+  is_high_impact: true
+  open_access: true
+  used_for:
+  - high_impact_replication
+  - computerized_open_ended_layout
+  - structurally_equivalent_item_set
+  parameter_bindings: {}
+  notes: CC BY open-access eLife article; Table 7 documents a structurally equivalent
+    three-item computerized CRT. Citation count checked against OpenAlex on 2026-08-23.
