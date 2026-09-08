@@ -49,7 +49,7 @@ stimuli:
   good_bye_text: {type: text, font: SimHei, text: "测验完成，感谢参与。\n\n按空格键退出。", color: black, height: 32, wrapWidth: 1000, pos: [0, 0]}
 triggers:
   map: {exp_onset: 1, exp_end: 2, block_onset: 3, block_end: 4, bat_ball_onset: 11, widgets_onset: 12, lily_pads_onset: 13, response_submit: 51, response_timeout: 59, good_bye_onset: 60}
-  driver: {type: serial_url, url: "loop://", baudrate: 115200, timeout: 1, prefix: [1, 225, 1, 0]}
+  driver: {type: mock, print_codes: true}
   policy: {strict: false}
   timing: {post_delay_s: 0.001}
 qa:
