@@ -127,6 +127,12 @@ The implementation used PsyFlow's trial identity, `BlockUnit` execution, `StimUn
 
 ## Runtime
 
+For `same_within_sub`, the task now uses the browser's unsigned 32-bit rolling hash over the UTF-16 units of the participant ID. Each step multiplies by 31 and adds the next unit. ID 999 gives seed 56601. The earlier desktop version derived a different seed for the same ID. Keep the exported `subject_id`, `overall_seed`, `run_mode`, and item order when pooling versions.
+
+The parser accepts one normalized decimal token up to 15 characters, including a possible sign and point. Surrounding unit text is allowed. Multiple numbers, fractional expressions, percentages and blank submissions receive no credit. A timeout takes precedence over any unfinished entry.
+
+Human mode rejects QA and simulation profiles. Each diagnostic run selects two items and uses a nominal two-second response window. Diagnostic responders exercise Return submission and omission without typing an answer. Blank submissions count as `other`. Use the numeric parsing tests and browser entry checks for answer classification.
+
 ```powershell
 python main.py human
 python main.py qa --config config/config_qa.yaml

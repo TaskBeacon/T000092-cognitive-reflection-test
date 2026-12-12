@@ -23,6 +23,7 @@ from psyflow import (
 )
 
 from src import build_crt_item_order, run_trial, summarize_crt_trials
+from src.utils import participant_seed
 
 
 MODES = ("human", "qa", "sim")
@@ -38,6 +39,8 @@ def run(options: TaskRunOptions) -> None:
 
     task_root = Path(__file__).resolve().parent
     cfg = load_config(str(options.config_path))
+    if options.mode == "human" and ("qa" in cfg["raw"] or "sim" in cfg["raw"]):
+        raise ValueError("Human runs cannot use diagnostic configs")
 
     output_dir: Path | None = None
     runtime_scope = nullcontext()
@@ -59,6 +62,9 @@ def run(options: TaskRunOptions) -> None:
             subject_data = SubInfo(cfg["subform_config"]).collect()
 
         settings = TaskSettings.from_dict(cfg["task_config"])
+        if settings.seed_mode == "same_within_sub" and all(s is None for s in settings.block_seed):
+            settings.overall_seed = participant_seed(subject_data["subject_id"])
+            settings.set_block_seed(settings.overall_seed)
         settings.add_subinfo(subject_data)
         if output_dir is not None:
             output_dir.mkdir(parents=True, exist_ok=True)
@@ -115,6 +121,8 @@ def run(options: TaskRunOptions) -> None:
 
         result_path = Path(settings.res_file)
         result_path.parent.mkdir(parents=True, exist_ok=True)
+        for row in all_rows:
+            row.update(subject_id=subject_data["subject_id"], run_mode=options.mode, overall_seed=int(settings.overall_seed))
         pd.DataFrame(all_rows).to_csv(result_path, index=False)
         summary = summarize_crt_trials(all_rows)
         result_path.with_name(f"{result_path.stem}_crt_summary.json").write_text(

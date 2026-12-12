@@ -10,10 +10,22 @@ from typing import Any, Iterable
 _NUMBER_PATTERN = re.compile(r"[-+]?(?:\d+(?:\.\d*)?|\.\d+)")
 
 
+def participant_seed(subject_id: object) -> int:
+    """Match psyflow-web TaskSettings.hashString over UTF-16 code units."""
+    data = str(subject_id).encode("utf-16-le")
+    value = 0
+    for offset in range(0, len(data), 2):
+        unit = data[offset] | (data[offset + 1] << 8)
+        value = (31 * value + unit) & 0xFFFFFFFF
+    return value
+
+
 def build_crt_item_order(item_ids: Iterable[str], *, n_items: int, seed: int) -> list[str]:
     """Schedule CRT items without replacement using a stable block seed."""
 
     items = [str(item).strip() for item in item_ids if str(item).strip()]
+    if len(set(items)) != len(items):
+        raise ValueError("Duplicate CRT item")
     if not items:
         raise ValueError("CRT item_ids cannot be empty")
     if n_items < 1 or n_items > len(items):
@@ -26,12 +38,14 @@ def build_crt_item_order(item_ids: Iterable[str], *, n_items: int, seed: int) ->
 def parse_numeric_response(value: Any) -> Decimal | None:
     """Extract one normalized decimal number from a participant response."""
 
-    text = unicodedata.normalize("NFKC", str(value or "")).strip().replace(",", "")
-    match = _NUMBER_PATTERN.search(text)
-    if match is None:
+    text = unicodedata.normalize("NFKC", str(value if value is not None else "")).strip()
+    matches = _NUMBER_PATTERN.findall(text)
+    if len(matches) != 1 or len(matches[0]) > 15 or ".." in text:
+        return None
+    if re.search(r"\d\s*[%/]", text):
         return None
     try:
-        return Decimal(match.group(0))
+        return Decimal(matches[0])
     except InvalidOperation:
         return None
 

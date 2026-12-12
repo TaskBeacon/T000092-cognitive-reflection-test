@@ -1,4 +1,26 @@
-from src.utils import build_crt_item_order, classify_response, parse_numeric_response, summarize_crt_trials
+import pytest
+
+from src.utils import build_crt_item_order, classify_response, parse_numeric_response, participant_seed, summarize_crt_trials
+
+
+def test_subject_schedule_matches_browser():
+    items = ["bat_ball", "widgets", "lily_pads"]
+    assert participant_seed(999) == 56601
+    assert participant_seed("sim092") == 3392617234
+    assert build_crt_item_order(items, n_items=3, seed=participant_seed(999)) == items
+    assert build_crt_item_order(items, n_items=2, seed=participant_seed("sim092")) == ["lily_pads", "widgets"]
+
+
+def test_duplicate_items_rejected():
+    with pytest.raises(ValueError, match="Duplicate"):
+        build_crt_item_order(["widgets", " widgets "], n_items=2, seed=1)
+
+
+def test_ambiguous_input_is_not_a_correct_response():
+    assert parse_numeric_response(0) == 0
+    for value in ["", "5 or 100", "5/1", "5%", "5,000", "5..", "5.00000000000000001"]:
+        assert parse_numeric_response(value) is None
+        assert classify_response(value, correct_value=5, intuitive_value=100) == "other"
 
 
 def test_item_order_is_deterministic_and_without_replacement():
